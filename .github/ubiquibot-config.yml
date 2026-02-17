@@ -6,3 +6,12 @@ features:
     header: "Thank you for contributing to UbiquiBot! Please be sure to set your wallet address before completing your first task so that the automatic payout upon task completion will work for you."
     displayHelpMenu: true
     footer: "###### Also please star this repository and [@ubiquity/devpool-directory](https://github.com/ubiquity/devpool-directory/) to show your support. It helps a lot!"
+# AI Duplicate Detection Configuration
+# Allows per-repository tuning of similarity thresholds
+duplicateDetection:
+  enabled: true
+  similarityThreshold: 0.85
+  maxResults: 5
+  considerLabels: true
+  considerBody: true
+  considerTitle: true
