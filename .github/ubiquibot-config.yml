@@ -6,3 +6,13 @@ features:
     header: "Thank you for contributing to UbiquiBot! Please be sure to set your wallet address before completing your first task so that the automatic payout upon task completion will work for you."
     displayHelpMenu: true
     footer: "###### Also please star this repository and [@ubiquity/devpool-directory](https://github.com/ubiquity/devpool-directory/) to show your support. It helps a lot!"
+# Discussion Incentives Configuration
+# Enables conversation incentives on GitHub Discussions
+discussionIncentives:
+  enabled: true
+  # Reward multiplier for discussion contributions (relative to issue contributions)
+  rewardMultiplier: 0.5
+  # Minimum word count for a discussion comment to qualify
+  minWordCount: 10
+  # Whether to track quality metrics (upvotes, marked as answer)
+  trackQuality: true
